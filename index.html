@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dusun Gandu</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: '#308A84',
+                        primaryLight: '#7DBBB6',
+                        darkGreen: '#1E6A65',
+                        bgLight: '#F3FAFA',
+                        bgMint: '#E4F6F4'
+                    }
+                }
+            }
+        }
+    </script>
+    <script>
+        $(document).ready(function(){
+
+            $(".nav-link").click(function(){
+
+                $(".nav-link")
+                    .removeClass("nav-active")
+                    .addClass("text-gray-500");
+
+                $(this)
+                    .removeClass("text-gray-500")
+                    .addClass("nav-active");
+
+            });
+
+        });
+        $(window).on("scroll", function(){
+
+    let scrollPos = $(document).scrollTop() + 120;
+
+    $("section").each(function(){
+
+        let top = $(this).offset().top;
+        let bottom = top + $(this).outerHeight();
+        let id = $(this).attr("id");
+
+        if(scrollPos >= top && scrollPos < bottom){
+
+            $(".nav-link")
+                .removeClass("nav-active")
+                .addClass("text-gray-500");
+
+            $("a[href='#"+id+"']")
+                .removeClass("text-gray-500")
+                .addClass("nav-active");
+
+        }
+
+    });
+
+});
+    </script>
+    <style>
+        html{
+            scroll-behavior:smooth;
+        }
+
+        body{
+            background-color:#FAFAFA;
+        }
+
+        .nav-link{
+            transition: all .3s ease;
+        }
+
+        .nav-link:hover{
+            color:#308A84;
+        }
+
+        .nav-active{
+            color:#308A84 !important;
+            border-bottom:3px solid #308A84;
+        }
+</style>
+</head>
+<body class="text-gray-800 antialiased">
+
+    <nav class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center
+    bg-white/90 backdrop-blur-md sticky top-0 z-50 shadow rounded-b-2xl">
+
+        <div class="text-2xl font-bold text-primary">
+            Dusun Gandu
+        </div>
+
+        <div class="hidden md:flex items-center space-x-8">
+
+            <a href="#sectionFirst"
+                id="profileDusun"
+                class="nav-link nav-active font-medium pb-2">
+                Profile Dusun
+            </a>
+
+            <a href="#sectionPakDukuh"
+                id="pakDukuh"
+                class="nav-link text-gray-500 font-medium pb-2">
+                Bapak Dukuh
+            </a>
+
+            <a href="#umkmSection"
+                id="umkmPage"
+                class="nav-link text-gray-500 font-medium pb-2">
+                UMKM
+            </a>
+
+        </div>
+
+    </nav>
+
+    <main class="max-w-7xl mx-auto px-6 pb-20 space-y-24">
+
+    <section id="sectionFirst" class="relative overflow-hidden border border-[#D5EFEA] w-screen left-1/2 -translate-x-1/2 min-h-[500px]">
+
+        <!-- Background Video -->
+        <video
+            autoplay
+            muted
+            loop
+            playsinline
+            class="absolute inset-0 w-full h-full object-cover">
+
+            <source src="assets/video/view.mp4" type="video/mp4">
+
+            Browser Anda tidak mendukung video.
+        </video>
+
+        <!-- Overlay agar tulisan tetap terbaca -->
+        <div class="absolute inset-0 bg-black/40"></div>
+
+        <!-- Isi -->
+        <section
+    id="sectionFirst"
+    class="relative overflow-hidden h-[700px] flex items-center justify-center">
+
+    <!-- Video -->
+    <video
+        autoplay
+        muted
+        loop
+        playsinline
+        class="absolute inset-0 w-full h-full object-cover">
+
+        <source src="assets/video/view.mp4" type="video/mp4">
+
+    </video>
+
+    <!-- Overlay -->
+    <div class="absolute inset-0 bg-black/40"></div>
+
+    <!-- Isi -->
+    <div class="relative z-10 flex flex-col items-center justify-center text-center px-6 max-w-4xl">
+
+        <span class="inline-block bg-[#FDF0B5] text-[#9E7A15] text-xs font-semibold px-4 py-2 rounded-full mb-6">
+            Selamat Datang
+        </span>
+
+        <h1 class="text-5xl md:text-7xl font-bold text-white mb-6 leading-tight">
+            Mengenal Lebih Dekat Dusun Gandu
+        </h1>
+
+        <p class="text-xl text-gray-200 leading-relaxed">
+            Jelajahi sejarah luhur, kekayaan geografis, dan keragaman demografi
+            yang membentuk karakter unik komunitas kami tercinta.
+        </p>
+
+    </div>
+
+</section>
+
+    </section>
+
+        <section>
+            <div class="flex items-center space-x-3 mb-6">
+                <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                <h2 class="text-2xl font-bold text-primary">Sejarah</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="md:col-span-2 bg-white rounded-2xl border border-gray-200 p-8">
+                    <h3 class="text-xl font-bold text-darkGreen mb-4">Sejarah Singkat Padukuhan Gandu</h3>
+                    <p class="text-gray-600 mb-4 leading-relaxed">Padukuhan Gandu merupakan salah satu padukuhan di Kalurahan Mertelu, Kapanewon Gedangsari, Kabupaten Gunungkidul, Daerah Istimewa Yogyakarta. Sejarah perkembangannya tidak terlepas dari terbentuknya Kalurahan Mertelu sebagai bagian dari penataan wilayah pemerintahan di Kabupaten Gunungkidul.</p>
+                    <p class="text-gray-600 leading-relaxed">Sejak dahulu, masyarakat Padukuhan Gandu menggantungkan kehidupan pada sektor pertanian, perkebunan, dan peternakan dengan menjunjung tinggi nilai gotong royong. Seiring waktu, padukuhan ini terus berkembang melalui pembangunan infrastruktur, peningkatan kualitas sumber daya manusia, serta pelestarian budaya dan kebersamaan masyarakat menuju lingkungan yang lebih maju dan sejahtera.</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="flex items-center space-x-3 mb-6">
+                <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                <h2 class="text-2xl font-bold text-primary">Geografi</h2>
+            </div>
+            <p class="text-gray-500 mb-8">Letak strategis dan kekayaan alam yang menjadi tumpuan kehidupan warga.</p>
+            
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="md:col-span-2 bg-[#F6F4ED] rounded-2xl border border-gray-200 overflow-hidden relative min-h-[300px]">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15810.514991503182!2d110.60927057510908!3d-7.8290593172156795!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a492b799e773b%3A0xa2f5c3ebbf7e7e7!2sGandu%2C%20Mertelu%2C%20Gedang%20Sari%2C%20Gunungkidul%20Regency%2C%20Special%20Region%20of%20Yogyakarta%2C%20Indonesia!5e0!3m2!1sen!2sus!4v1783666120745!5m2!1sen!2sus"
+                        width="100%"
+                        height="500"
+                        style="border:0;"
+                        allowfullscreen
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+                <div class="space-y-6">
+                    <div class="bg-white p-6 rounded-2xl border border-gray-200">
+                        <div class="flex items-center space-x-3 mb-3">
+                            <div class="w-10 h-10 rounded-full bg-bgMint flex items-center justify-center text-primary">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            </div>
+                            <h3 class="text-lg font-bold text-darkGreen">Lokasi & Batas</h3>
+                        </div>
+                        <p class="text-gray-500 text-sm leading-relaxed">Terletak di Padukuhan Gandu, Kalurahan Mertelu, Kapanewon Gedangsari, Kabupaten Gunungkidul, Daerah Istimewa Yogyakarta. Dusun ini berada di kawasan perbukitan dengan akses yang terhubung ke padukuhan lain di wilayah Mertelu serta memiliki lingkungan yang masih asri dan didominasi lahan pertanian.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-2xl border border-gray-200">
+                        <div class="flex items-center space-x-3 mb-3">
+                            <div class="w-10 h-10 rounded-full bg-bgMint flex items-center justify-center text-primary">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"></path></svg>
+                            </div>
+                            <h3 class="text-lg font-bold text-darkGreen">Iklim & Tanah</h3>
+                        </div>
+                        <p class="text-gray-500 text-sm leading-relaxed">Memiliki iklim tropis dengan suhu yang relatif sejuk karena berada di kawasan perbukitan. Kondisi tanah di Padukuhan Gandu dimanfaatkan masyarakat untuk kegiatan pertanian dan perkebunan, yang menjadi salah satu mata pencaharian utama warga.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="flex items-center space-x-3 mb-6">
+                <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                <h2 class="text-2xl font-bold text-primary">Demografi</h2>
+            </div>
+            <p class="text-gray-500 mb-8">Komposisi penduduk yang beragam dan saling melengkapi membangun kekuatan sosial dusun.</p>
+            
+            <div class="bg-bgMint rounded-3xl p-8">
+
+    <!-- Statistik -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+        <!-- Total Penduduk -->
+        <div class="bg-white rounded-2xl p-8 text-center shadow-sm hover:shadow-lg transition">
+            <div class="w-14 h-14 mx-auto mb-4 rounded-full bg-bgMint flex items-center justify-center">
+                <svg class="w-7 h-7 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>
+            </div>
+
+            <h3 class="text-5xl font-bold text-darkGreen">394</h3>
+            <p class="mt-2 text-sm font-semibold uppercase tracking-wider text-gray-500">
+                Total Penduduk
+            </p>
+        </div>
+
+        <!-- Kepala Keluarga -->
+        <div class="bg-white rounded-2xl p-8 text-center shadow-sm hover:shadow-lg transition">
+            <div class="w-14 h-14 mx-auto mb-4 rounded-full bg-bgMint flex items-center justify-center">
+                <svg class="w-7 h-7 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3"/>
+                </svg>
+            </div>
+
+            <h3 class="text-5xl font-bold text-darkGreen">141</h3>
+            <p class="mt-2 text-sm font-semibold uppercase tracking-wider text-gray-500">
+                Kepala Keluarga
+            </p>
+        </div>
+
+    </div>
+
+    <!-- Mata Pencaharian -->
+    <div class="mt-6 bg-white border border-[#CDEBE8] rounded-2xl p-8">
+
+        <div class="flex flex-col md:flex-row items-center gap-6">
+
+            <div class="w-20 h-20 rounded-full bg-white flex items-center justify-center text-4xl shadow-sm">
+                🌾
+            </div>
+
+            <div class="flex-1 text-center md:text-left">
+
+                <h3 class="text-2xl font-bold text-primary mb-2">
+                    Mata Pencaharian Utama
+                </h3>
+
+                <p class="text-xl font-semibold text-darkGreen mb-2">
+                    Sebagian besar penduduk bekerja sebagai <span class="text-primary">Petani</span>
+                </p>
+
+                <p class="text-gray-600 leading-relaxed">
+                    Pertanian merupakan sektor mata pencaharian utama masyarakat Dusun Gandu.
+                    Warga mengelola lahan pertanian untuk menghasilkan berbagai komoditas yang
+                    menjadi sumber penghasilan dan penopang perekonomian dusun.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+        </section>
+
+        <hr class="border-gray-200">
+
+        <section class="bg-white rounded-[2rem] border border-gray-100 p-8 md:p-12 shadow-sm" id="sectionPakDukuh">
+            <div class="flex flex-col md:flex-row items-center gap-8">
+                <div class="rounded-2xl overflow-hidden w-72 h-80">
+                    <img src="assets/images/fotopakdukuh.jpeg" alt="Bapak Nur" class="w-full h-full object-cover">
+                </div>
+                <div>
+                    <span class="inline-block bg-[#FDF0B5] text-[#9E7A15] text-xs font-semibold px-4 py-1.5 rounded-full mb-6">Kepala Dusun Gandu</span>
+                    <h1 class="text-4xl md:text-5xl font-bold text-primary mb-6 leading-tight">Bapak Nur</h1>
+                    <div class="flex space-x-4">
+                        <a href="https://wa.me/6285228868024"
+                        target="_blank"
+                        class="bg-primary text-white px-6 py-3 rounded-full text-sm font-medium hover:bg-darkGreen transition-colors inline-block">
+                            Hubungi Beliau
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="grid md:grid-cols-3 gap-6">
+            <div class="bg-[#E4F6F4] rounded-2xl p-8 border border-[#D5EFEA]">
+                <div class="w-12 h-12 bg-primaryLight text-white rounded-full flex items-center justify-center mb-6">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path></svg>
+                </div>
+                <h3 class="text-2xl font-bold text-primary mb-4">Visi Utama</h3>
+                <div class="flex space-x-4">
+                        <div class="w-8 h-8 flex-shrink-0 bg-[#A6DCD6] text-darkGreen font-bold rounded-full flex items-center justify-center">1</div>
+                        <div>
+                          <h4 class="font-bold text-gray-800 mb-1">Makin meningkatnya peran masyarakat dalam pembangunan.</h4>
+                        </div>
+                </div>
+                <div class="flex space-x-4">
+                        <div class="w-8 h-8 flex-shrink-0 bg-[#A6DCD6] text-darkGreen font-bold rounded-full flex items-center justify-center">2</div>
+                        <div>
+                          <h4 class="font-bold text-gray-800 mb-1">Makin baiknya kebijakan-kebijakan pemerintah desa dalam penyelengaraan pemerintahan desa.</h4>
+                        </div>
+                </div>
+                <div class="flex space-x-4">
+                        <div class="w-8 h-8 flex-shrink-0 bg-[#A6DCD6] text-darkGreen font-bold rounded-full flex items-center justify-center">3</div>
+                        <div>
+                          <h4 class="font-bold text-gray-800 mb-1">Makin baiknya kualitas pembangunan desa.</h4>
+                        </div>
+                </div>
+                <div class="flex space-x-4">
+                        <div class="w-8 h-8 flex-shrink-0 bg-[#A6DCD6] text-darkGreen font-bold rounded-full flex items-center justify-center">4</div>
+                        <div>
+                          <h4 class="font-bold text-gray-800 mb-1">Makin meningkatnya kesejahteraan kehidupan dari masyarakat</h4>
+                        </div>
+                </div>
+            </div>
+            <div class="md:col-span-2 bg-white rounded-2xl p-8 border border-gray-200">
+                <div class="flex items-center space-x-3 mb-8">
+                    <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                    <h3 class="text-2xl font-bold text-primary">Misi Kepemimpinan</h3>
+                </div>
+                
+                <div class="space-y-6">
+                    <div class="flex space-x-4">
+                        <div class="w-8 h-8 flex-shrink-0 bg-[#A6DCD6] text-darkGreen font-bold rounded-full flex items-center justify-center">1</div>
+                        <div>
+                            <h4 class="font-bold text-gray-800 mb-1">Menyelenggarakan pemerintahan desa yang efisien, efektif, dan bersih dengan mengutamakan masyarakat .</h4>
+                        </div>
+                    </div>
+                    <div class="flex space-x-4">
+                        <div class="w-8 h-8 flex-shrink-0 bg-[#A6DCD6] text-darkGreen font-bold rounded-full flex items-center justify-center">2</div>
+                        <div>
+                            <h4 class="font-bold text-gray-800 mb-1">Meningkatkan sumber sumber pendanaan pemerintahan dan pembangunan desa.</h4>
+                        </div>
+                    </div>
+                    <div class="flex space-x-4">
+                        <div class="w-8 h-8 flex-shrink-0 bg-[#A6DCD6] text-darkGreen font-bold rounded-full flex items-center justify-center">3</div>
+                        <div>
+                            <h4 class="font-bold text-gray-800 mb-1">Mengembangkan pemberdayaan masyarakat dan kemitraan dalam pelaksanaan pembangunan desa.</h4>
+                        </div>
+                    </div>
+                    <div class="flex space-x-4">
+                        <div class="w-8 h-8 flex-shrink-0 bg-[#A6DCD6] text-darkGreen font-bold rounded-full flex items-center justify-center">4</div>
+                        <div>
+                            <h4 class="font-bold text-gray-800 mb-1">Meningkatkan kualitas sumber daya manusia dalam pembangunan desa yang berkelanjutan.</h4>
+                        </div>
+                    </div>
+                    <div class="flex space-x-4">
+                        <div class="w-8 h-8 flex-shrink-0 bg-[#A6DCD6] text-darkGreen font-bold rounded-full flex items-center justify-center">5</div>
+                        <div>
+                            <h4 class="font-bold text-gray-800 mb-1">Mengembangkan perekonomian desa.</h4>
+                        </div>
+                    </div>
+                    <div class="flex space-x-4">
+                        <div class="w-8 h-8 flex-shrink-0 bg-[#A6DCD6] text-darkGreen font-bold rounded-full flex items-center justify-center">6</div>
+                        <div>
+                            <h4 class="font-bold text-gray-800 mb-1">Menciptakan rasa aman, tentram, dalam suasana kehidupan desa yang demokratis dan agamis.</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="border-gray-200">
+
+        <section class="text-center max-w-2xl mx-auto mb-10" id="umkmSection">
+            <h1 class="text-4xl md:text-5xl font-bold text-darkGreen mb-6">UMKM Lokal Dusun Gandu</h1>
+            <p class="text-gray-500 text-lg">Mendukung karya dan usaha masyarakat desa. Jelajahi berbagai produk unggulan dari kerajinan tangan hingga hasil bumi segar.</p>
+        </section>
+
+        <section class="grid md:grid-cols-3 gap-8">
+            <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden flex flex-col">
+                <div class="p-6 flex-1 flex flex-col">
+                    <h3 class="text-xl font-bold text-darkGreen mb-3">Anyaman Bambu</h3>
+                    <p class="text-gray-500 text-sm mb-6 flex-1">Kerajinan tangan otentik dari bambu pilihan. Memproduksi bakul, tampah, dan hiasan rumah bernuansa alami.</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden flex flex-col">
+                <div class="p-6 flex-1 flex flex-col">
+                    <h3 class="text-xl font-bold text-darkGreen mb-3">Tape Singkong</h3>
+                    <p class="text-gray-500 text-sm mb-6 flex-1">Oleh-oleh khas olahan singkong dengan cita rasa legit alami tanpa bahan pengawet buatan.</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden flex flex-col">
+                <div class="p-6 flex-1 flex flex-col">
+                    <h3 class="text-xl font-bold text-darkGreen mb-3">Arang</h3>
+                    <p class="text-gray-500 text-sm mb-6 flex-1">Produksi arang berkualitas dari bahan pilihan yang menghasilkan panas stabil dan tahan lama untuk kebutuhan usaha kuliner maupun rumah tangga.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="text-center max-w-2xl mx-auto mb-10" id="kebudayaanSection">
+            <h1 class="text-4xl md:text-5xl font-bold text-darkGreen mb-6">Kebudayaan Lokal Dusun Gandu</h1>
+            <p class="text-gray-500 text-lg">Mendukung karya dan usaha masyarakat desa. Jelajahi berbagai produk unggulan dari kerajinan tangan hingga hasil bumi segar.</p>
+        </section>
+
+        <section class="grid md:grid-cols-3 gap-8">
+            <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden flex flex-col">
+                <div class="swiper prokerSwiper h-56">
+                    <div class="swiper-wrapper">
+                        <!-- FOTO -->
+                        <div class="swiper-slide">
+                            <img src="assets/images/rasulan1.jpeg"
+                                class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                </div>
+                <!-- Isi Card -->
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-darkGreen mb-3">
+                       Tradisi Rasulan Dusun Gandu
+                    </h3>
+                    <p class="text-gray-500">
+                        Ungkapan rasa syukur masyarakat atas melimpahnya hasil bumi dan keselamatan warga melalui tradisi luhur yang sarat akan nilai kebersamaan.
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden flex flex-col">
+                <div class="swiper prokerSwiper h-56">
+                    <div class="swiper-wrapper">
+                        <!-- FOTO -->
+                        <div class="swiper-slide">
+                            <img src="assets/images/sholawat1.jpeg"
+                                class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                </div>
+                <!-- Isi Card -->
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-darkGreen mb-3">
+                        Sholawat Kuno Jawa
+                    </h3>
+                    <p class="text-gray-500">
+                        Pelestarian seni kearifan lokal melalui lantunan sholawat bermelodi khas Jawa yang sarat akan pesan spiritual, kedamaian, dan ajaran kebaikan.
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden flex flex-col">
+                <div class="swiper prokerSwiper h-56">
+                    <div class="swiper-wrapper">
+                        <!-- FOTO -->
+                        <div class="swiper-slide">
+                            <img src="assets/images/tirakatan.jpeg"
+                                class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                </div>
+                <!-- Isi Card -->
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-darkGreen mb-3">
+                        Malam Tirakatan
+                    </h3>
+                    <p class="text-gray-500">
+                        Malam perenungan dan doa bersama warga Dusun Gandu sebagai wujud rasa syukur, mengenang perjuangan leluhur, serta memohon keselamatan bagi seluruh masyarakat.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="text-center max-w-2xl mx-auto mb-10" id="prokerSection">
+            <h1 class="text-4xl md:text-5xl font-bold text-darkGreen mb-6">Program Kerja KKN UAJY</h1>
+            <p class="text-gray-500 text-lg">Berbagai program kerja yang telah dilaksanakan oleh mahasiswa KKN UAJY sebagai bentuk pengabdian kepada masyarakat Dusun Gandu dalam mendukung pengembangan potensi, edukasi, dan penyediaan media informasi desa.</p>
+        </section>
+
+        <section class="grid md:grid-cols-3 gap-8">
+            <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden flex flex-col">
+                <div class="swiper prokerSwiper h-56">
+                    <div class="swiper-wrapper">
+                        <!-- FOTO -->
+                        <div class="swiper-slide">
+                            <img src="assets/images/senam.jpeg"
+     class="w-full h-full object-contain bg-gray-100">
+                        </div> 
+                    </div>
+                    <div class="swiper-pagination"></div>
+                </div>
+                <!-- Isi Card -->
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-darkGreen mb-3">
+                        Senam Kebugaran Jasmani Bersama Lansia Dan Warga Gandu
+                    </h3>
+                    <p class="text-gray-500">
+                        Kegiatan senam kebugaran jasmani yang diikuti oleh lansia dan seluruh warga Dusun Gandu guna menjaga kesehatan tubuh, meningkatkan pola hidup sehat, serta mempererat tali silaturahmi.
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden flex flex-col">
+                <div class="swiper prokerSwiper h-56">
+                    <div class="swiper-wrapper">
+                        <!-- FOTO -->
+                        <div class="swiper-slide">
+                            <img src="assets/images/bing.jpeg"
+                                class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                </div>
+                <!-- Isi Card -->
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-darkGreen mb-3">
+                        Little Linguist : Langkah Awal Berbahasa Inggris
+                    </h3>
+                    <p class="text-gray-500">
+                        Langkah awal mengajak anak-anak mengenal dan menyukai bahasa Inggris melalui metode pembelajaran yang menyenangkan, kreatif, dan mudah dipahami.
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden flex flex-col">
+                <div class="swiper prokerSwiper h-56">
+                    <div class="swiper-wrapper">
+                        <!-- FOTO -->
+                        <div class="swiper-slide">
+                            <img src="assets/images/jumatbersih.jpeg"
+                                class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                </div>
+                <!-- Isi Card -->
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-darkGreen mb-3">
+                        Penguatan Nilai Gotongroyong Melalui Kegiatan Jumat Bersih
+                    </h3>
+                    <p class="text-gray-500">
+                        Kegiatan kerja bakti membersihkan lingkungan desa secara bersama-sama guna menciptakan lingkungan yang bersih dan sehat sekaligus mempererat semangat gotong royong antar warga.
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden flex flex-col">
+                <div class="swiper prokerSwiper h-56">
+                    <div class="swiper-wrapper">
+                        <!-- FOTO -->
+                        <div class="swiper-slide">
+                            <img src="assets/images/pupuk.jpeg"
+                                class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                </div>
+                <!-- Isi Card -->
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-darkGreen mb-3">
+                        Transformasi Sampah Rumah Tangga Menjadi Pupuk Organik
+                    </h3>
+                    <p class="text-gray-500">
+                        Kegiatan ini bertujuan mengedukasi masyarakat mengenai pemanfaatan sampah organik rumah tangga menjadi pupuk organik yang ramah lingkungan. Melalui pelatihan dan praktik langsung, warga diajak mengurangi volume sampah sekaligus menghasilkan pupuk yang dapat dimanfaatkan untuk kebutuhan pertanian maupun pekarangan.
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden flex flex-col">
+                <div class="swiper prokerSwiper h-56">
+                    <div class="swiper-wrapper">
+                        <!-- FOTO -->
+                        <div class="swiper-slide">
+                            <img src="assets/images/sampah.jpeg"
+                                class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                </div>
+                <!-- Isi Card -->
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-darkGreen mb-3">
+                        Pengelolaan Limbah Sampah di Dua Masjid
+                    </h3>
+                    <p class="text-gray-500">
+                        Program ini dilaksanakan untuk meningkatkan kesadaran masyarakat akan pentingnya pengelolaan limbah sampah di lingkungan masjid.
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden flex flex-col">
+                <div class="swiper prokerSwiper h-56">
+                    <div class="swiper-wrapper">
+                        <!-- FOTO -->
+                        <div class="swiper-slide">
+                            <img src="assets/images/qris.jpeg"
+                                class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                </div>
+                <!-- Isi Card -->
+                <div class="p-6">
+                    <h3 class="text-xl font-bold text-darkGreen mb-3">
+                        Digitalisasi UMKM Melalui Workshop Penggunaan Qris
+                    </h3>
+                    <p class="text-gray-500">
+                        Workshop ini bertujuan membantu pelaku UMKM di Dusun Gandu dalam mengadopsi sistem pembayaran digital melalui QRIS. Dengan adanya pelatihan ini, diharapkan pelaku usaha dapat memperluas metode transaksi, meningkatkan kemudahan pelayanan kepada pelanggan, serta mendukung perkembangan usaha di era digital.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-primary pt-16 pb-8 px-6 text-white mt-12">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center mb-8 border-b border-[#43A09A] pb-8">
+            <div class="text-2xl font-bold mb-6 md:mb-0">Dusun Gandu</div>
+        </div>
+        <div class="max-w-7xl mx-auto text-center md:text-right text-xs text-[#A6DCD6]">
+            © 2026 Dusun Gandu. KKN 89 Universitas Atma Jaya Yogyakarta.
+        </div>
+    </footer>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<script>
+
+document.querySelectorAll(".prokerSwiper").forEach((el) => {
+
+    const swiper = new Swiper(el, {
+
+        loop: true,
+
+        autoplay: {
+            delay: 3000,
+            disableOnInteraction: false,
+        },
+
+        pagination: {
+            el: el.querySelector(".swiper-pagination"),
+            clickable: true,
+        },
+
+        on: {
+        slideChange() {
+
+            const video = el.querySelector(".swiper-slide-active video");
+
+            if(video){
+
+                swiper.autoplay.stop();
+
+                video.currentTime = 0;
+
+                video.play().catch(err => console.log(err));
+
+                video.onended = () => {
+                    swiper.slideNext();
+                    swiper.autoplay.start();
+                };
+
+            }else{
+                swiper.autoplay.start();
+            }
+
+        }
+    }
+
+    });
+
+});
+
+</script>
+</body>
+</html>
